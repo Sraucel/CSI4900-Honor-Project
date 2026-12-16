@@ -23,6 +23,6 @@ jobs:
         with:
           target_sync_branch: main
           target_repo_token: ${{ secrets.GITHUB_TOKEN }}
-          upstream_sync_repo: owner/original-repo # REPLACE WITH THE ORIGINAL 'OWNER/REPO'
+          upstream_sync_repo: DavidfishMC/CSI4900-Honor-Project
           upstream_sync_branch: main
           force: true # This ensures it stays a perfect mirror, overwriting any drift
