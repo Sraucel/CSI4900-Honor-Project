@@ -15,7 +15,7 @@ jobs:
           playwright install --with-deps chromium
       - name: Visit app
         env:
-          APP_URL: https://arukaphishing.streamlit.app/
+          APP_URL: https://ArukaAI.streamlit.app/
         run: |
           python - <<'EOF'
           import os
